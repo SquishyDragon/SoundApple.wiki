@@ -1,11 +1,11 @@
 # Songs
 ### Full CRUD
-Logged in Users will be able to upload songs / albums
+Logged in Users will be able to upload songs and create albums
 
 # Audio Player
 ### Read Only
-Users will be able to play the songs / albums
+Users will be able to play the songs they choose
 
-# Playlist
-### Full CRUD
-Users will be able to add songs / albums to custom made/named playlists
+# Album
+### Add and Delete Album
+Users will be able to add albums to to hold their songs
